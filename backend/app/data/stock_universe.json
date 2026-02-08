@@ -1,0 +1,960 @@
+{
+  "description": "Stock universe for screening - US stocks in Automation, Robotics, Defense & Electronics sectors",
+  "last_updated": "2024-02-01",
+  "stocks": [
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "NOC",
+      "name": "Northrop Grumman Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "GD",
+      "name": "General Dynamics Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "LHX",
+      "name": "L3Harris Technologies Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing Company",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "HII",
+      "name": "Huntington Ingalls Industries",
+      "sector": "Defense",
+      "sub_sector": "Shipbuilding"
+    },
+    {
+      "ticker": "TDG",
+      "name": "TransDigm Group Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "HWM",
+      "name": "Howmet Aerospace Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "TXT",
+      "name": "Textron Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace & Defense"
+    },
+    {
+      "ticker": "LDOS",
+      "name": "Leidos Holdings Inc",
+      "sector": "Defense",
+      "sub_sector": "Defense IT Services"
+    },
+    {
+      "ticker": "SAIC",
+      "name": "Science Applications International",
+      "sector": "Defense",
+      "sub_sector": "Defense IT Services"
+    },
+    {
+      "ticker": "CACI",
+      "name": "CACI International Inc",
+      "sector": "Defense",
+      "sub_sector": "Defense IT Services"
+    },
+    {
+      "ticker": "BAH",
+      "name": "Booz Allen Hamilton",
+      "sector": "Defense",
+      "sub_sector": "Defense Consulting"
+    },
+    {
+      "ticker": "KTOS",
+      "name": "Kratos Defense & Security",
+      "sector": "Defense",
+      "sub_sector": "Defense Technology"
+    },
+    {
+      "ticker": "AVAV",
+      "name": "AeroVironment Inc",
+      "sector": "Defense",
+      "sub_sector": "Unmanned Systems"
+    },
+    {
+      "ticker": "MRCY",
+      "name": "Mercury Systems Inc",
+      "sector": "Defense",
+      "sub_sector": "Defense Electronics"
+    },
+    {
+      "ticker": "AXON",
+      "name": "Axon Enterprise Inc",
+      "sector": "Defense",
+      "sub_sector": "Law Enforcement Tech"
+    },
+    {
+      "ticker": "CW",
+      "name": "Curtiss-Wright Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "HEI",
+      "name": "HEICO Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "SPR",
+      "name": "Spirit AeroSystems Holdings",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "WWD",
+      "name": "Woodward Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "MOG.A",
+      "name": "Moog Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Components"
+    },
+    {
+      "ticker": "ESLT",
+      "name": "Elbit Systems Ltd",
+      "sector": "Defense",
+      "sub_sector": "Defense Electronics"
+    },
+    {
+      "ticker": "PSN",
+      "name": "Parsons Corporation",
+      "sector": "Defense",
+      "sub_sector": "Defense Engineering"
+    },
+    {
+      "ticker": "ROK",
+      "name": "Rockwell Automation Inc",
+      "sector": "Automation",
+      "sub_sector": "Industrial Automation"
+    },
+    {
+      "ticker": "EMR",
+      "name": "Emerson Electric Co",
+      "sector": "Automation",
+      "sub_sector": "Industrial Automation"
+    },
+    {
+      "ticker": "AME",
+      "name": "AMETEK Inc",
+      "sector": "Automation",
+      "sub_sector": "Electronic Instruments"
+    },
+    {
+      "ticker": "KEYS",
+      "name": "Keysight Technologies Inc",
+      "sector": "Automation",
+      "sub_sector": "Test & Measurement"
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne Inc",
+      "sector": "Automation",
+      "sub_sector": "Test Equipment & Robotics"
+    },
+    {
+      "ticker": "ZBRA",
+      "name": "Zebra Technologies Corp",
+      "sector": "Automation",
+      "sub_sector": "Enterprise Automation"
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc",
+      "sector": "Robotics",
+      "sub_sector": "Medical Robotics"
+    },
+    {
+      "ticker": "IRBT",
+      "name": "iRobot Corporation",
+      "sector": "Robotics",
+      "sub_sector": "Consumer Robotics"
+    },
+    {
+      "ticker": "CGNX",
+      "name": "Cognex Corporation",
+      "sector": "Automation",
+      "sub_sector": "Machine Vision"
+    },
+    {
+      "ticker": "NOVT",
+      "name": "Novanta Inc",
+      "sector": "Automation",
+      "sub_sector": "Precision Motion"
+    },
+    {
+      "ticker": "BRKS",
+      "name": "Brooks Automation Inc",
+      "sector": "Automation",
+      "sub_sector": "Semiconductor Automation"
+    },
+    {
+      "ticker": "ONTO",
+      "name": "Onto Innovation Inc",
+      "sector": "Automation",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "MKSI",
+      "name": "MKS Instruments Inc",
+      "sector": "Automation",
+      "sub_sector": "Process Control"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp",
+      "sector": "Automation",
+      "sub_sector": "Laser Technology"
+    },
+    {
+      "ticker": "IPGP",
+      "name": "IPG Photonics Corporation",
+      "sector": "Automation",
+      "sub_sector": "Laser Technology"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys Inc",
+      "sector": "Electronics",
+      "sub_sector": "EDA Software"
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems",
+      "sector": "Electronics",
+      "sub_sector": "EDA Software"
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip Technology Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "ON",
+      "name": "ON Semiconductor Corp",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors NV",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "SWKS",
+      "name": "Skyworks Solutions Inc",
+      "sector": "Electronics",
+      "sub_sector": "RF Semiconductors"
+    },
+    {
+      "ticker": "QRVO",
+      "name": "Qorvo Inc",
+      "sector": "Electronics",
+      "sub_sector": "RF Semiconductors"
+    },
+    {
+      "ticker": "MPWR",
+      "name": "Monolithic Power Systems",
+      "sector": "Electronics",
+      "sub_sector": "Power Semiconductors"
+    },
+    {
+      "ticker": "POWI",
+      "name": "Power Integrations Inc",
+      "sector": "Electronics",
+      "sub_sector": "Power Semiconductors"
+    },
+    {
+      "ticker": "ALGM",
+      "name": "Allegro MicroSystems Inc",
+      "sector": "Electronics",
+      "sub_sector": "Sensor ICs"
+    },
+    {
+      "ticker": "SITM",
+      "name": "SiTime Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Timing Solutions"
+    },
+    {
+      "ticker": "FORM",
+      "name": "FormFactor Inc",
+      "sector": "Electronics",
+      "sub_sector": "Test Equipment"
+    },
+    {
+      "ticker": "ENTG",
+      "name": "Entegris Inc",
+      "sector": "Electronics",
+      "sub_sector": "Materials & Chemicals"
+    },
+    {
+      "ticker": "CMC",
+      "name": "Commercial Metals Company",
+      "sector": "Machinery",
+      "sub_sector": "Steel & Materials"
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc",
+      "sector": "Machinery",
+      "sub_sector": "Heavy Machinery"
+    },
+    {
+      "ticker": "DE",
+      "name": "Deere & Company",
+      "sector": "Machinery",
+      "sub_sector": "Agricultural Machinery"
+    },
+    {
+      "ticker": "AGCO",
+      "name": "AGCO Corporation",
+      "sector": "Machinery",
+      "sub_sector": "Agricultural Machinery"
+    },
+    {
+      "ticker": "CNHI",
+      "name": "CNH Industrial NV",
+      "sector": "Machinery",
+      "sub_sector": "Agricultural Machinery"
+    },
+    {
+      "ticker": "PH",
+      "name": "Parker-Hannifin Corporation",
+      "sector": "Machinery",
+      "sub_sector": "Motion & Control"
+    },
+    {
+      "ticker": "ITW",
+      "name": "Illinois Tool Works Inc",
+      "sector": "Machinery",
+      "sub_sector": "Industrial Products"
+    },
+    {
+      "ticker": "ETN",
+      "name": "Eaton Corporation PLC",
+      "sector": "Machinery",
+      "sub_sector": "Electrical Equipment"
+    },
+    {
+      "ticker": "DOV",
+      "name": "Dover Corporation",
+      "sector": "Machinery",
+      "sub_sector": "Industrial Equipment"
+    },
+    {
+      "ticker": "IR",
+      "name": "Ingersoll Rand Inc",
+      "sector": "Machinery",
+      "sub_sector": "Industrial Equipment"
+    },
+    {
+      "ticker": "FLS",
+      "name": "Flowserve Corporation",
+      "sector": "Machinery",
+      "sub_sector": "Flow Control"
+    },
+    {
+      "ticker": "XYL",
+      "name": "Xylem Inc",
+      "sector": "Machinery",
+      "sub_sector": "Water Technology"
+    },
+    {
+      "ticker": "GNRC",
+      "name": "Generac Holdings Inc",
+      "sector": "Machinery",
+      "sub_sector": "Power Equipment"
+    },
+    {
+      "ticker": "GGG",
+      "name": "Graco Inc",
+      "sector": "Machinery",
+      "sub_sector": "Fluid Handling"
+    },
+    {
+      "ticker": "IEX",
+      "name": "IDEX Corporation",
+      "sector": "Machinery",
+      "sub_sector": "Fluid Handling"
+    },
+    {
+      "ticker": "RRX",
+      "name": "Regal Rexnord Corporation",
+      "sector": "Machinery",
+      "sub_sector": "Motion Control"
+    },
+    {
+      "ticker": "LII",
+      "name": "Lennox International Inc",
+      "sector": "Machinery",
+      "sub_sector": "HVAC Systems"
+    },
+    {
+      "ticker": "TT",
+      "name": "Trane Technologies PLC",
+      "sector": "Machinery",
+      "sub_sector": "HVAC Systems"
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls International",
+      "sector": "Machinery",
+      "sub_sector": "Building Automation"
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell International Inc",
+      "sector": "Industrial",
+      "sub_sector": "Diversified Industrial"
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M Company",
+      "sector": "Industrial",
+      "sub_sector": "Diversified Industrial"
+    },
+    {
+      "ticker": "GE",
+      "name": "GE Aerospace",
+      "sector": "Industrial",
+      "sub_sector": "Aerospace"
+    },
+    {
+      "ticker": "ABB",
+      "name": "ABB Ltd",
+      "sector": "Automation",
+      "sub_sector": "Industrial Automation"
+    },
+    {
+      "ticker": "FANUY",
+      "name": "Fanuc Corporation ADR",
+      "sector": "Robotics",
+      "sub_sector": "Industrial Robotics"
+    },
+    {
+      "ticker": "YASKY",
+      "name": "Yaskawa Electric ADR",
+      "sector": "Robotics",
+      "sub_sector": "Industrial Robotics"
+    },
+    {
+      "ticker": "OMRNY",
+      "name": "Omron Corporation ADR",
+      "sector": "Automation",
+      "sub_sector": "Factory Automation"
+    },
+    {
+      "ticker": "KYOCY",
+      "name": "Kyocera Corporation ADR",
+      "sector": "Electronics",
+      "sub_sector": "Electronic Components"
+    },
+    {
+      "ticker": "MRAAY",
+      "name": "Murata Manufacturing ADR",
+      "sector": "Electronics",
+      "sub_sector": "Electronic Components"
+    },
+    {
+      "ticker": "TRMB",
+      "name": "Trimble Inc",
+      "sector": "Automation",
+      "sub_sector": "Positioning Technology"
+    },
+    {
+      "ticker": "OSK",
+      "name": "Oshkosh Corporation",
+      "sector": "Defense",
+      "sub_sector": "Defense Vehicles"
+    },
+    {
+      "ticker": "AJRD",
+      "name": "Aerojet Rocketdyne",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Propulsion"
+    },
+    {
+      "ticker": "ACHR",
+      "name": "Archer Aviation Inc",
+      "sector": "Defense",
+      "sub_sector": "eVTOL / Urban Air Mobility"
+    },
+    {
+      "ticker": "JOBY",
+      "name": "Joby Aviation Inc",
+      "sector": "Defense",
+      "sub_sector": "eVTOL / Urban Air Mobility"
+    },
+    {
+      "ticker": "RKLB",
+      "name": "Rocket Lab USA Inc",
+      "sector": "Defense",
+      "sub_sector": "Space Launch"
+    },
+    {
+      "ticker": "LUNR",
+      "name": "Intuitive Machines Inc",
+      "sector": "Defense",
+      "sub_sector": "Space Services"
+    },
+    {
+      "ticker": "RDW",
+      "name": "Redwire Corporation",
+      "sector": "Defense",
+      "sub_sector": "Space Infrastructure"
+    },
+    {
+      "ticker": "MNTS",
+      "name": "Momentus Inc",
+      "sector": "Defense",
+      "sub_sector": "Space Services"
+    },
+    {
+      "ticker": "ASTS",
+      "name": "AST SpaceMobile Inc",
+      "sector": "Defense",
+      "sub_sector": "Space Communications"
+    },
+    {
+      "ticker": "BWXT",
+      "name": "BWX Technologies Inc",
+      "sector": "Defense",
+      "sub_sector": "Nuclear Components"
+    },
+    {
+      "ticker": "DRS",
+      "name": "Leonardo DRS Inc",
+      "sector": "Defense",
+      "sub_sector": "Defense Electronics"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies Inc",
+      "sector": "Defense",
+      "sub_sector": "Defense Software"
+    },
+    {
+      "ticker": "PATH",
+      "name": "UiPath Inc",
+      "sector": "Automation",
+      "sub_sector": "RPA Software"
+    },
+    {
+      "ticker": "VEEV",
+      "name": "Veeva Systems Inc",
+      "sector": "Automation",
+      "sub_sector": "Industry Software"
+    },
+    {
+      "ticker": "PTC",
+      "name": "PTC Inc",
+      "sector": "Automation",
+      "sub_sector": "Industrial Software"
+    },
+    {
+      "ticker": "ANSS",
+      "name": "ANSYS Inc",
+      "sector": "Automation",
+      "sub_sector": "Simulation Software"
+    },
+    {
+      "ticker": "AZPN",
+      "name": "Aspen Technology Inc",
+      "sector": "Automation",
+      "sub_sector": "Process Optimization"
+    },
+    {
+      "ticker": "TYL",
+      "name": "Tyler Technologies Inc",
+      "sector": "Automation",
+      "sub_sector": "Government Software"
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet Inc",
+      "sector": "Defense",
+      "sub_sector": "Cybersecurity"
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks Inc",
+      "sector": "Defense",
+      "sub_sector": "Cybersecurity"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings Inc",
+      "sector": "Defense",
+      "sub_sector": "Cybersecurity"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler Inc",
+      "sector": "Defense",
+      "sub_sector": "Cybersecurity"
+    },
+    {
+      "ticker": "S",
+      "name": "SentinelOne Inc",
+      "sector": "Defense",
+      "sub_sector": "Cybersecurity"
+    },
+    {
+      "ticker": "NLOK",
+      "name": "NortonLifeLock Inc",
+      "sector": "Defense",
+      "sub_sector": "Cybersecurity"
+    },
+    {
+      "ticker": "VMW",
+      "name": "VMware Inc",
+      "sector": "Automation",
+      "sub_sector": "Virtualization"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding NV",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "TOELY",
+      "name": "Tokyo Electron ADR",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "ACLS",
+      "name": "Axcelis Technologies Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "UCTT",
+      "name": "Ultra Clean Holdings Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "ICHR",
+      "name": "Ichor Holdings Ltd",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    },
+    {
+      "ticker": "VSH",
+      "name": "Vishay Intertechnology Inc",
+      "sector": "Electronics",
+      "sub_sector": "Discrete Semiconductors"
+    },
+    {
+      "ticker": "DIOD",
+      "name": "Diodes Incorporated",
+      "sector": "Electronics",
+      "sub_sector": "Discrete Semiconductors"
+    },
+    {
+      "ticker": "STM",
+      "name": "STMicroelectronics NV",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "IFNNY",
+      "name": "Infineon Technologies ADR",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "RNECY",
+      "name": "Renesas Electronics ADR",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed Inc",
+      "sector": "Electronics",
+      "sub_sector": "Wide Bandgap Semiconductors"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Electronics",
+      "sub_sector": "AI/GPU Semiconductors"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "QCOM",
+      "name": "QUALCOMM Incorporated",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductors"
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology Inc",
+      "sector": "Electronics",
+      "sub_sector": "Memory Semiconductors"
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Data Storage"
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate Technology Holdings",
+      "sector": "Electronics",
+      "sub_sector": "Data Storage"
+    },
+    {
+      "ticker": "AEIS",
+      "name": "Advanced Energy Industries",
+      "sector": "Electronics",
+      "sub_sector": "Power Electronics"
+    },
+    {
+      "ticker": "CRUS",
+      "name": "Cirrus Logic Inc",
+      "sector": "Electronics",
+      "sub_sector": "Audio ICs"
+    },
+    {
+      "ticker": "SLAB",
+      "name": "Silicon Laboratories Inc",
+      "sector": "Electronics",
+      "sub_sector": "Mixed Signal ICs"
+    },
+    {
+      "ticker": "LSCC",
+      "name": "Lattice Semiconductor Corp",
+      "sector": "Electronics",
+      "sub_sector": "FPGAs"
+    },
+    {
+      "ticker": "XLNX",
+      "name": "Xilinx Inc",
+      "sector": "Electronics",
+      "sub_sector": "FPGAs"
+    },
+    {
+      "ticker": "SMTC",
+      "name": "Semtech Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Analog Semiconductors"
+    },
+    {
+      "ticker": "MXIM",
+      "name": "Maxim Integrated Products",
+      "sector": "Electronics",
+      "sub_sector": "Analog Semiconductors"
+    },
+    {
+      "ticker": "PI",
+      "name": "Impinj Inc",
+      "sector": "Electronics",
+      "sub_sector": "RFID Technology"
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum Holdings Inc",
+      "sector": "Electronics",
+      "sub_sector": "Optical Components"
+    },
+    {
+      "ticker": "II-VI",
+      "name": "II-VI Incorporated",
+      "sector": "Electronics",
+      "sub_sector": "Optical Components"
+    },
+    {
+      "ticker": "VIAV",
+      "name": "Viavi Solutions Inc",
+      "sector": "Electronics",
+      "sub_sector": "Network Test Equipment"
+    },
+    {
+      "ticker": "NVMI",
+      "name": "Nova Ltd",
+      "sector": "Electronics",
+      "sub_sector": "Metrology Equipment"
+    },
+    {
+      "ticker": "CAMT",
+      "name": "Camtek Ltd",
+      "sector": "Electronics",
+      "sub_sector": "Inspection Equipment"
+    },
+    {
+      "ticker": "OLED",
+      "name": "Universal Display Corporation",
+      "sector": "Electronics",
+      "sub_sector": "Display Technology"
+    },
+    {
+      "ticker": "MTSI",
+      "name": "MACOM Technology Solutions",
+      "sector": "Electronics",
+      "sub_sector": "RF Semiconductors"
+    },
+    {
+      "ticker": "PLAB",
+      "name": "Photronics Inc",
+      "sector": "Electronics",
+      "sub_sector": "Photomasks"
+    },
+    {
+      "ticker": "TDY",
+      "name": "Teledyne Technologies Inc",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Electronics"
+    },
+    {
+      "ticker": "FLIR",
+      "name": "FLIR Systems Inc",
+      "sector": "Defense",
+      "sub_sector": "Thermal Imaging"
+    },
+    {
+      "ticker": "VSAT",
+      "name": "Viasat Inc",
+      "sector": "Defense",
+      "sub_sector": "Satellite Communications"
+    },
+    {
+      "ticker": "GRMN",
+      "name": "Garmin Ltd",
+      "sector": "Electronics",
+      "sub_sector": "GPS/Navigation"
+    },
+    {
+      "ticker": "TTEK",
+      "name": "Tetra Tech Inc",
+      "sector": "Industrial",
+      "sub_sector": "Engineering Services"
+    },
+    {
+      "ticker": "J",
+      "name": "Jacobs Solutions Inc",
+      "sector": "Industrial",
+      "sub_sector": "Engineering Services"
+    },
+    {
+      "ticker": "KBR",
+      "name": "KBR Inc",
+      "sector": "Defense",
+      "sub_sector": "Government Services"
+    },
+    {
+      "ticker": "ATRO",
+      "name": "Astronics Corporation",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Electronics"
+    },
+    {
+      "ticker": "DCO",
+      "name": "Ducommun Incorporated",
+      "sector": "Defense",
+      "sub_sector": "Aerospace Structures"
+    },
+    {
+      "ticker": "AIR",
+      "name": "AAR Corp",
+      "sector": "Defense",
+      "sub_sector": "Aviation Services"
+    },
+    {
+      "ticker": "KLIC",
+      "name": "Kulicke and Soffa Industries",
+      "sector": "Electronics",
+      "sub_sector": "Semiconductor Equipment"
+    }
+  ]
+}

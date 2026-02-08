@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* Utility classes for the app */
+.btn {
+  @apply px-4 py-2 rounded-md font-medium transition-colors;
+}
+
+.btn-primary {
+  @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-4;
+}
+
+.input {
+  @apply border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.table-header {
+  @apply bg-gray-100 text-left text-sm font-semibold text-gray-700 uppercase tracking-wider;
+}
+
+/* Score indicators */
+.score-high {
+  @apply text-green-600 font-semibold;
+}
+
+.score-medium {
+  @apply text-yellow-600 font-semibold;
+}
+
+.score-low {
+  @apply text-red-600 font-semibold;
+}

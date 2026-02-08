@@ -1,0 +1,54 @@
+============================================
+   MY STOCK SCREENER - Quick Start Guide
+============================================
+
+STARTING THE APP
+----------------
+1. Double-click "start.bat" in the project folder
+   (C:\Users\mpers\My_Stock_Screener\start.bat)
+
+2. Two terminal windows will open:
+   - Backend (Python/FastAPI)
+   - Frontend (React/Vite)
+
+3. Wait a few seconds, then open your browser:
+   - App:      http://localhost:5173
+   - API Docs: http://localhost:8000/docs
+
+
+STOPPING THE APP
+----------------
+Option A: Double-click "stop.bat" in the project folder
+
+Option B: Close both terminal windows manually
+
+
+TROUBLESHOOTING
+---------------
+Problem: Frontend shows connection errors
+Solution: Make sure the Backend terminal is running without errors.
+          If needed, run stop.bat first, then start.bat again.
+
+Problem: "Module not found" errors
+Solution: The start.bat script auto-installs dependencies.
+          If issues persist, manually run:
+          - Backend:  cd backend && pip install -r requirements.txt
+          - Frontend: cd frontend && npm install
+
+Problem: Port already in use
+Solution: Run stop.bat to kill any existing servers, then start.bat
+
+
+FILES
+-----
+start.bat  - Starts both frontend and backend
+stop.bat   - Stops all servers
+
+
+URLS
+----
+Frontend App:  http://localhost:5173
+Backend API:   http://localhost:8000
+API Docs:      http://localhost:8000/docs
+
+============================================
